@@ -12,6 +12,7 @@
 <p align="center">
   <a href="https://morvarid-ghafouri.github.io/"><img alt="Website" src="https://img.shields.io/badge/Website-0f8a80?style=flat-square"></a>
   <a href="mailto:morvarid543@gmail.com"><img alt="Email morvarid543@gmail.com" src="https://img.shields.io/badge/Email-morvarid543%40gmail.com-0b2d30?style=flat-square"></a>
+  <a href="mailto:morvarid.ghafouri@gmail.com"><img alt="Email morvarid.ghafouri@gmail.com" src="https://img.shields.io/badge/Email-morvarid.ghafouri%40gmail.com-0b2d30?style=flat-square"></a>
   <a href="https://linkedin.com/in/morvarid-ghafouri"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
   <a href="https://orcid.org/0009-0005-3830-6659"><img alt="ORCID 0009-0005-3830-6659" src="https://img.shields.io/badge/ORCID-0009--0005--3830--6659-A6CE39?style=flat-square&logo=orcid&logoColor=white"></a>
   <a href="https://morvarid-ghafouri.github.io/assets/Morvarid_Ghafouri_CV.pdf"><img alt="Curriculum vitae (PDF)" src="https://img.shields.io/badge/CV-PDF-8a7340?style=flat-square"></a>
@@ -19,7 +20,7 @@
 
 Hi, I'm Morvarid. I design EEG brain-computer interfaces that turn motor imagery into movement, including a patented wheelchair a person can drive with imagined motion.
 
-> **Currently:** seeking PhD positions in neuroscience and brain-computer interfaces.
+I'd love to take on more work in neuroscience and brain-computer interfaces, in academic research and in industry, and I'm open to collaborations.
 
 Cofounder and Head of R&D at Cafe IMED in Tehran, where I build BCI systems with clinicians for people with disabilities.
 
@@ -100,4 +101,4 @@ Thesis: *Simulation of a leg physiotherapy robot in MATLAB.* Supervised by Dr. A
 
 ## Contact
 
-[Website](https://morvarid-ghafouri.github.io/) · [morvarid543@gmail.com](mailto:morvarid543@gmail.com) · [LinkedIn](https://linkedin.com/in/morvarid-ghafouri) · [ORCID 0009-0005-3830-6659](https://orcid.org/0009-0005-3830-6659) · [CV (PDF)](https://morvarid-ghafouri.github.io/assets/Morvarid_Ghafouri_CV.pdf)
+[Website](https://morvarid-ghafouri.github.io/) · [morvarid543@gmail.com](mailto:morvarid543@gmail.com) · [morvarid.ghafouri@gmail.com](mailto:morvarid.ghafouri@gmail.com) · [LinkedIn](https://linkedin.com/in/morvarid-ghafouri) · [ORCID 0009-0005-3830-6659](https://orcid.org/0009-0005-3830-6659) · [CV (PDF)](https://morvarid-ghafouri.github.io/assets/Morvarid_Ghafouri_CV.pdf)
